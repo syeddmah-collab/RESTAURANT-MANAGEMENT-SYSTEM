@@ -134,3 +134,11 @@ export async function getUserByOpenId(openId: string) {
 }
 
 // TODO: add feature queries here as your schema grows.
+
+
+/** Close the managed MySQL pool after finite maintenance/seed scripts. */
+export async function closeDb(): Promise<void> {
+  const client = (_db as unknown as { $client?: { end: () => Promise<void> } } | null)?.$client;
+  _db = null;
+  if (client) await client.end();
+}
