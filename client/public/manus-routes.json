@@ -1,0 +1,1 @@
+{"routes":[{"path":"/","title":"Dastarkh Menu"},{"path":"/login","title":"Staff Login"},{"path":"/owner","title":"Owner Dashboard"},{"path":"/cashier","title":"Cashier POS"},{"path":"/kitchen","title":"Kitchen Display"},{"path":"/waiter","title":"Waiter View"},{"path":"/order/:orderCode","title":"Order Tracking"}]}
